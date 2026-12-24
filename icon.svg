@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="bg-g" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="nd-left" x1="27" y1="80" x2="44" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4338CA"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="nd-mid" x1="52" y1="58" x2="82" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F43F5E"/>
+      <stop offset="48%" stop-color="#FB923C"/>
+      <stop offset="85%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="nd-right" x1="72" y1="86" x2="82" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FACC15"/>
+      <stop offset="55%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+    <linearGradient id="nd-page-blue" x1="-21" y1="12" x2="-1" y2="-15" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="55%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="nd-page-warm" x1="1" y1="12" x2="21" y2="-15" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F43F5E"/>
+      <stop offset="52%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#FDE047"/>
+    </linearGradient>
+    <linearGradient id="nd-streak-blue" x1="19" y1="91" x2="57" y2="53" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4338CA"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="nd-streak-warm" x1="33" y1="85" x2="61" y2="57" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#FDE047"/>
+    </linearGradient>
+    <linearGradient id="nd-star-blue" x1="0" y1="-7" x2="0" y2="7" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="nd-star-warm" x1="0" y1="-5" x2="0" y2="5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <mask id="nd-slash-mask">
+      <rect width="120" height="120" fill="white"/>
+      <line x1="18" y1="95" x2="62" y2="51" stroke="black" stroke-width="11.5" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <rect width="120" height="120" rx="26" fill="url(#bg-g)"/>
+  <g transform="translate(4.8, 4.8) scale(0.92)">
+    <g mask="url(#nd-slash-mask)">
+      <path d="M 27 78 L 27 49 C 27 36, 40 34, 46 45 L 54 60" stroke="url(#nd-left)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 53.5 59.5 L 64 79 C 70 89, 82 86, 82 74 L 82 65" stroke="url(#nd-mid)" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 74 84 C 79 82, 82 78, 82 71 L 82 65" stroke="url(#nd-right)" stroke-width="13.5" stroke-linecap="round"/>
+    </g>
+    <g>
+      <line x1="19" y1="91" x2="57" y2="53" stroke="url(#nd-streak-blue)" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="33" y1="85" x2="61" y2="57" stroke="url(#nd-streak-warm)" stroke-width="3" stroke-linecap="round"/>
+      <line x1="15" y1="84" x2="32" y2="67" stroke="#3B82F6" stroke-width="1.8" stroke-linecap="round" opacity="0.9"/>
+      <line x1="37" y1="94" x2="47" y2="84" stroke="#F97316" stroke-width="1.8" stroke-linecap="round" opacity="0.9"/>
+      <circle cx="31" cy="91.5" r="1.7" fill="#FB923C"/>
+    </g>
+    <g transform="translate(76, 40) rotate(42)">
+      <path d="M -2 15.5 C -9 12, -17 12, -23.5 15 L -23.5 -12.5 C -17 -15.5, -9 -15.5, -2 -12" stroke="#2563EB" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M 2 15.5 C 9 12, 17 12, 23.5 15 L 23.5 -12.5 C 17 -15.5, 9 -15.5, 2 -12" stroke="#F97316" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M -1 13.5 C -8 10, -15.5 10, -21.5 13 L -21.5 -11.5 C -15.5 -14.5, -8 -14.5, -1 -11 Z" fill="#FFFFFF"/>
+      <path d="M 1 13.5 C 8 10, 15.5 10, 21.5 13 L 21.5 -11.5 C 15.5 -14.5, 8 -14.5, 1 -11 Z" fill="#FFF7ED"/>
+      <path d="M -1 11.5 C -7 8, -14.5 8, -20.5 11 L -20.5 -13.5 C -14.5 -16.5, -7 -16.5, -1 -13 Z" fill="url(#nd-page-blue)"/>
+      <path d="M 1 11.5 C 7 8, 14.5 8, 20.5 11 L 20.5 -13.5 C 14.5 -16.5, 7 -16.5, 1 -13 Z" fill="url(#nd-page-warm)"/>
+      <line x1="0" y1="-13" x2="0" y2="12.5" stroke="#1E293B" stroke-opacity="0.18" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <g>
+      <path d="M 0 -7 Q 0 0 7 0 Q 0 0 0 7 Q 0 0 -7 0 Q 0 0 0 -7 Z" transform="translate(86, 15)" fill="url(#nd-star-blue)"/>
+      <path d="M 0 -4.2 Q 0 0 4.2 0 Q 0 0 0 4.2 Q 0 0 -4.2 0 Q 0 0 0 -4.2 Z" transform="translate(53, 22)" fill="#2563EB"/>
+      <path d="M 0 -3 Q 0 0 3 0 Q 0 0 0 3 Q 0 0 -3 0 Q 0 0 0 -3 Z" transform="translate(97, 26)" fill="#FB923C"/>
+      <path d="M 0 -4.8 Q 0 0 4.8 0 Q 0 0 0 4.8 Q 0 0 -4.8 0 Q 0 0 0 -4.8 Z" transform="translate(94, 65)" fill="url(#nd-star-warm)"/>
+    </g>
+  </g>
+</svg>

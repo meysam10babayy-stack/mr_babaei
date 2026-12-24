@@ -1,10 +1,16 @@
-/* Service Worker - آکادمی نودَرس (نسخه ۱۱۰ پایدار و فوق‌سریع) */
-const CACHE_NAME = 'nodars-academy-v110';
+/* Service Worker - آکادمی نودَرس (نسخه ۱۱۱ پایدار و فوق‌سریع) */
+const CACHE_NAME = 'nodars-academy-v111';
 const APP_SHELL = [
   './',
   './index.html',
   './data.js?v=90',
-  './manifest.json'
+  './manifest.json?v=111',
+  './manifest.json',
+  './icon-192.png',
+  './icon-512.png',
+  './icon-512-maskable.png',
+  './apple-touch-icon.png',
+  './icon.svg'
 ];
 const CDN_LIBS = [
   'https://cdn.tailwindcss.com',
@@ -154,4 +160,4 @@ self.addEventListener('fetch', (event) => {
     })
   );
 });
-// v110-liara-nodejs-sqlite-wal-dedicated-server
+// v111-liara-nodejs-sqlite-wal-dedicated-server
