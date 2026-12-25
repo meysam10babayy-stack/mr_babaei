@@ -1,10 +1,10 @@
-/* Service Worker - آکادمی نودَرس (نسخه ۱۱۷ پایدار و فوق‌سریع) */
-const CACHE_NAME = 'nodars-academy-v117';
+/* Service Worker - آکادمی نودَرس (نسخه ۱۲۲ پایدار و فوق‌سریع) */
+const CACHE_NAME = 'nodars-academy-v122';
 const APP_SHELL = [
   './',
   './index.html',
   './data.js?v=90',
-  './manifest.json?v=117',
+  './manifest.json?v=122',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
@@ -150,7 +150,8 @@ self.addEventListener('fetch', (event) => {
       if (cached) return cached;
       return fetch(req)
         .then((res) => {
-          if (res && (res.status === 200 || res.type === 'opaque')) {
+          // هرگز پاسخ‌های opaque دامنه‌های خارجی را در کش قفل نکن تا خطاهای 404/403 موقت دائمی نشوند
+          if (res && res.status === 200 && res.type !== 'opaque') {
             const copy = res.clone();
             caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
           }
@@ -160,4 +161,4 @@ self.addEventListener('fetch', (event) => {
     })
   );
 });
-// v117-liara-nodejs-sqlite-wal-dedicated-server
+// v122-bugfixes-profile-sw-animations-and-perf-opt
