@@ -1,10 +1,10 @@
-/* Service Worker - آکادمی نودَرس (نسخه ۱۲۲ پایدار و فوق‌سریع) */
-const CACHE_NAME = 'nodars-academy-v122';
+/* Service Worker - آکادمی نودَرس (نسخه ۱۲۴ پایدار و فوق‌سریع) */
+const CACHE_NAME = 'nodars-academy-v124';
 const APP_SHELL = [
   './',
   './index.html',
   './data.js?v=90',
-  './manifest.json?v=122',
+  './manifest.json?v=124',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
@@ -129,7 +129,7 @@ self.addEventListener('fetch', (event) => {
               if (!done && allowOfflineFallback) { done = true; resolve(offlineResp()); }
             });
         };
-        const tid = setTimeout(() => finishFromCache(netFailed), 1400);
+        const tid = setTimeout(() => finishFromCache(netFailed), 1100);
         netFetch.then((res) => {
           clearTimeout(tid);
           if (done) return;
@@ -161,4 +161,4 @@ self.addEventListener('fetch', (event) => {
     })
   );
 });
-// v122-bugfixes-profile-sw-animations-and-perf-opt
+// v124-cinematic-3d-lifelike-characters-160x160
