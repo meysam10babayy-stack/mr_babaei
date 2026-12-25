@@ -1,10 +1,10 @@
-/* Service Worker - آکادمی نودَرس (نسخه ۱۱۳ پایدار و فوق‌سریع) */
-const CACHE_NAME = 'nodars-academy-v113';
+/* Service Worker - آکادمی نودَرس (نسخه ۱۱۷ پایدار و فوق‌سریع) */
+const CACHE_NAME = 'nodars-academy-v117';
 const APP_SHELL = [
   './',
   './index.html',
   './data.js?v=90',
-  './manifest.json?v=113',
+  './manifest.json?v=117',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
@@ -160,4 +160,4 @@ self.addEventListener('fetch', (event) => {
     })
   );
 });
-// v113-liara-nodejs-sqlite-wal-dedicated-server
+// v117-liara-nodejs-sqlite-wal-dedicated-server
