@@ -1,10 +1,10 @@
-/* Service Worker - آکادمی نودَرس (نسخه ۱۲۶ بهینه‌شده — باز شدن آنی Stale-While-Revalidate و نصب سبک) */
-const CACHE_NAME = 'nodars-academy-v126';
+/* Service Worker - آکادمی نودَرس (نسخه ۱۲۸ بهینه‌شده — باز شدن آنی Stale-While-Revalidate و نصب سبک) */
+const CACHE_NAME = 'nodars-academy-v128';
 const APP_SHELL = [
   './',
   './index.html',
   './data.js?v=90',
-  './manifest.json?v=126',
+  './manifest.json?v=128',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
@@ -143,4 +143,4 @@ self.addEventListener('fetch', (event) => {
     })
   );
 });
-// v126-full-stack-liara-github-pwa-optimization
+// v128-exam-builder-farsi-math-multi-topic-selector
