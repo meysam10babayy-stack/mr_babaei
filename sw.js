@@ -1,10 +1,10 @@
-/* Service Worker - آکادمی نودَرس (نسخه ۱۲۸ بهینه‌شده — باز شدن آنی Stale-While-Revalidate و نصب سبک) */
-const CACHE_NAME = 'nodars-academy-v128';
+/* Service Worker - آکادمی نودَرس (نسخه ۱۲۹ بهینه‌شده — باز شدن آنی Stale-While-Revalidate و نصب سبک) */
+const CACHE_NAME = 'nodars-academy-v129';
 const APP_SHELL = [
   './',
   './index.html',
   './data.js?v=90',
-  './manifest.json?v=128',
+  './manifest.json?v=129',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
@@ -143,4 +143,4 @@ self.addEventListener('fetch', (event) => {
     })
   );
 });
-// v128-exam-builder-farsi-math-multi-topic-selector
+// v129-allow-points-on-repeated-questions
