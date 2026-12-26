@@ -1,10 +1,10 @@
-/* Service Worker - آکادمی نودَرس (نسخه ۱۲۹ بهینه‌شده — باز شدن آنی Stale-While-Revalidate و نصب سبک) */
-const CACHE_NAME = 'nodars-academy-v129';
+/* Service Worker - آکادمی نودَرس (نسخه ۱۳۲ بهینه‌شده — باز شدن آنی Stale-While-Revalidate و نصب سبک) */
+const CACHE_NAME = 'nodars-academy-v132';
 const APP_SHELL = [
   './',
   './index.html',
   './data.js?v=90',
-  './manifest.json?v=129',
+  './manifest.json?v=132',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
@@ -143,4 +143,4 @@ self.addEventListener('fetch', (event) => {
     })
   );
 });
-// v129-allow-points-on-repeated-questions
+// v132-clean-accordion-students-and-reports
